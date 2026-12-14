@@ -1,0 +1,13 @@
+TLALLI CAFÉ — SITIO WEB
+
+1. Extrae toda la carpeta ZIP.
+2. Abre index.html en Chrome, Edge o Firefox. No requiere servidor, PHP ni base de datos.
+3. Para editar, abre la carpeta en Visual Studio Code. El diseño, HTML, CSS y JavaScript están en index.html; las imágenes y comercial se encuentran en assets/.
+4. Para publicar, sube el contenido de esta carpeta a un alojamiento estático (por ejemplo, Netlify). Conserva la carpeta assets junto a index.html.
+
+El carrito y el formulario generan solicitudes locales copiables y descargables. No envían mensajes, cobran, reciben reservas ni almacenan datos en un servidor. El carrito se guarda localmente cuando el navegador lo permite.
+Para operar comercialmente, configura un canal real de WhatsApp/contacto, confirma precios, ubicación, horarios, ficha técnica de biodegradabilidad y disponibilidad de servicio. No se ha inventado un teléfono ni domicilio.
+
+
+REDES SOCIALES
+Los iconos se encuentran en la barra superior y WhatsApp tiene un botón flotante. Para vincular las cuentas oficiales, edita TLALLI_SOCIAL en index.html: pega las URL de Instagram, Facebook, TikTok y YouTube y el número internacional de WhatsApp sin + ni espacios. Mientras no se configuren, se indica que los perfiles no están disponibles y WhatsApp permite compartir la marca, no contactar al negocio.

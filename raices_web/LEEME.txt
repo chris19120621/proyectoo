@@ -1,0 +1,30 @@
+RAÍCES BY KOKOA LABS — Proyecto demostrativo
+
+VISTA RÁPIDA
+Abre index.html directamente desde la carpeta descomprimida. Funciona sin instalar nada: consulta de lotes de ejemplo, imágenes, video y envío de historias guardadas localmente (no se comparten ni publican). La versión HTML independiente también funciona sin internet, salvo el enlace a OpenStreetMap.
+
+VERSIÓN CON BASE DE DATOS (XAMPP EN WINDOWS)
+1. Descomprime la carpeta raices_web en C:\xampp\htdocs\raices_web.
+2. Inicia Apache y MySQL desde XAMPP.
+3. Abre http://localhost/phpmyadmin y usa Importar para cargar database.sql.
+4. Abre http://localhost/raices_web/.
+5. Si MySQL tiene contraseña o puerto diferente, ajusta config.php.
+6. Para habilitar la moderación, abre CMD y ejecuta:
+   C:\xampp\php\php.exe -r "echo password_hash('TU_CLAVE_SEGURA', PASSWORD_DEFAULT);"
+   Reemplaza TU_CLAVE_SEGURA con una contraseña propia. Copia el resultado (hash completo) a admin_hash en config.php. No compartas tu contraseña.
+7. Ve a http://localhost/raices_web/admin.php, inicia sesión y aprueba o rechaza historias. Solo las aprobadas se publican en el muro.
+
+QR Y LOTES
+Ejemplos: RA-CH-001 y RA-TA-002.
+http://localhost/raices_web/?lote=RA-CH-001
+http://localhost/raices_web/?lote=RA-TA-002
+Al publicar la web, sustituye localhost por el dominio real en esas URL. El QR debe codificar la URL final con el lote. El QR impreso en la imagen proporcionada es ilustrativo y no se modifica con este proyecto. Se incluye un script opcional para generar PNG con URL real:
+   pip install qrcode[pil]
+   python generar_qr.py https://TU-DOMINIO/raices_web/ RA-CH-001
+Para escanear desde otro teléfono en una red local se necesita la IP LAN del servidor y permitir Apache en el firewall; localhost en el celular apunta al propio teléfono. No abrir puertos al internet sin configurar seguridad.
+
+PARA PUBLICAR
+Usa hospedaje PHP 8.1+ con MySQL, PDO MySQL y mbstring. Crea un usuario de BD de privilegios limitados y configura credenciales privadas, HTTPS, protección contra abuso, copias de seguridad y aviso de privacidad definitivo antes de recopilar historias reales. No publiques config.php como texto ni la base de datos. El proyecto no incluye alojamiento, contratos de distribución ni certificaciones. Lotes, fechas, impacto y testimonios de ejemplo son ilustrativos. Sustituye los datos por registros reales verificados. Los canales City Market y Walmart Express son propuestos, no confirmados. Las imágenes y video son los proporcionados por el usuario.
+
+REDES SOCIALES
+En index.html, reemplaza los enlaces genéricos de Instagram, Facebook, TikTok y YouTube por las URL de los perfiles oficiales de la marca. Actualmente abren las plataformas, no perfiles de Kokoa Labs.
